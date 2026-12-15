@@ -1,0 +1,3 @@
+#!/bin/bash
+# elfscan: rank the functions of a 32-bit ARM/MIPS ELF by ELFInsight anomaly score (static, in the offline VM)
+exec /data/lemon/venv/bin/python -I /data/lemon/elfscan/elfscan.py "$@"
